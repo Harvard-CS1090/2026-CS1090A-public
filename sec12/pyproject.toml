@@ -1,0 +1,30 @@
+# CS1090A Section 12 environment -- run the notebook with uv (https://docs.astral.sh/uv/):
+#
+#   uv sync
+#   uv run jupyter lab
+#
+# Deliberately narrow: exactly what the section notebook imports, and
+# nothing else. Students who want parity with FASOnDemand should use the `full`
+# extra in the HW0 pyproject instead.
+#
+# Upper bounds keep a mid-semester release from surprising a TF between sections.
+[project]
+name = "cs1090a-sec12"
+version = "2026.0"
+description = "CS1090A Fall 2026 Section 12 -- gradient boosting and AdaBoost"
+requires-python = ">=3.12,<3.14"
+
+dependencies = [
+    "numpy>=2.3,<3",
+    "pandas>=3,<4",
+    "matplotlib>=3.10,<4",
+    "scikit-learn>=1.9,<2",
+    "xgboost>=3,<4",
+    "jupyterlab>=4",
+]
+
+[project.optional-dependencies]
+authoring = [
+    "nbconvert>=7.16",
+    "nbformat>=5.10",
+]
